@@ -6,7 +6,7 @@ This project designs a production-grade, highly available web application archit
 
 The design achieves high availability and scalability through an Application Load Balancer and Auto Scaling Group, caches static content globally with CloudFront, protects the edge with AWS WAF, and runs a Multi-AZ RDS database with automatic failover. Systems Manager Session Manager provides administrative access with no bastion host, and Amazon CloudWatch + SNS give full observability into every layer.
 
-![Architecture Diagram](Scalable Web Application with ALB and Auto Scaling.png)
+![Architecture Diagram](Scalable%20Web%20Application%20with%20ALB%20and%20Auto%20Scaling.png)
 
 ## Table of Contents
 
