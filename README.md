@@ -121,4 +121,5 @@ AWS lab evidence screenshots are available in the [`evidences/`](evidences/) dir
 
 This presentation walks through the project step by step and shows the AWS components and configuration completed for the lab.
 
-[Watch the project presentation](aws-graduation-project-alexandre-kapete.mp4.mp4)
+- [Watch the presentation on YouTube](https://youtu.be/K8weEpCtenE)
+- [Watch the project presentation video](aws-graduation-project-alexandre-kapete.mp4.mp4)
