@@ -16,6 +16,7 @@ The design achieves high availability and scalability through an Application Loa
 - [Technologies Used](#technologies-used)
 - [Monitoring](#monitoring)
 - [Security](#security)
+- [Evidence](#evidence)
 
 ## Overview
 
@@ -96,3 +97,21 @@ Amazon CloudWatch collects metrics from five sources across the architecture:
 - **WAF**: Blocks common web attacks (OWASP Top 10) at the CloudFront edge.
 - **No bastion host**: Admin access goes through Systems Manager Session Manager instead of SSH.
 - **Encryption**: Data encrypted at rest (RDS, EBS) and in transit (TLS).
+
+## Evidence
+
+AWS lab evidence screenshots are available in the [`evidences/`](evidences/) directory:
+
+- [Screenshot 2026-11-27 195456](evidences/Captura%20de%20tela%202026-11-27%20195456.png)
+- [Screenshot 2026-11-27 200129](evidences/Captura%20de%20tela%202026-11-27%20200129.png)
+- [Screenshot 2026-11-27 200206](evidences/Captura%20de%20tela%202026-11-27%20200206.png)
+- [CloudFront error](evidences/The%20erro%20of%20Cloudfront.png)
+- [CloudFront domain](evidences/The%20cloudFront%20domani.png)
+- [EC2 instance](evidences/Instance.png)
+- [Instance session connection](evidences/Instance%20sessetion%20conect.png)
+- [NAT Gateway](evidences/NAT.png)
+- [Subnets](evidences/subnets.png)
+- [Target](evidences/the%20target.png)
+- [Target group error](evidences/the%20error%20of%20target%20group.png)
+- [Load balancer](evidences/the%20load%20Balance.png)
+- [Route tables](evidences/table%20routes.png)
