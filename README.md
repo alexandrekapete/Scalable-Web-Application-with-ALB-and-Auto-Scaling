@@ -17,6 +17,7 @@ The design achieves high availability and scalability through an Application Loa
 - [Monitoring](#monitoring)
 - [Security](#security)
 - [Evidence](#evidence)
+- [Project Walkthrough](#project-walkthrough)
 
 ## Overview
 
@@ -115,3 +116,9 @@ AWS lab evidence screenshots are available in the [`evidences/`](evidences/) dir
 - **CloudFront timeout:** A request to the distribution returned a `504 Gateway Timeout` error. [View screenshot](evidences/The%20erro%20of%20Cloudfront.png)
 - **Target group configuration:** The `manara-web-tg` target group has no registered targets. [View screenshot](evidences/the%20error%20of%20target%20group.png)
 - **EC2 instances:** The console shows instance states and Availability Zones for the lab environment. [View screenshot](evidences/Instance.png)
+
+## Project Walkthrough
+
+This presentation walks through the project step by step and shows the AWS components and configuration completed for the lab.
+
+[Watch the project presentation](aws-graduation-project-alexandre-kapete.mp4.mp4)
